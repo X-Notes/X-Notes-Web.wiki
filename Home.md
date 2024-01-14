@@ -1,1 +1,1 @@
-Welcome to the Noots wiki!
+Welcome to the X Notes wiki!
